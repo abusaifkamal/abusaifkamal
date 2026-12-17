@@ -10,8 +10,9 @@ I’m learning programming and building my skills one project at a time.
 - 🌱 Currently learning C programming, problem-solving, and core computer science concepts
 - 💻 Exploring programming through practice and small projects
 
-## Featured Repository
+## Featured Projects
 
+- [Bookshop Management System](https://github.com/abusaifkamal/Moon-bro-s-demo/tree/main/bookshop-management-system) — A C console app for book inventory, sales, and billing.
 - [Moon-bro-s-demo](https://github.com/abusaifkamal/Moon-bro-s-demo) — My first Git repository.
 
 ## Contact
