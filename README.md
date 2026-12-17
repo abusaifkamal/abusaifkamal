@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abu Saif Kamal Moon 👋
 
-<!--
-**abusaifkamal/abusaifkamal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science and Engineering Student at Daffodil International University
 
-Here are some ideas to get you started:
+I’m learning programming and building my skills one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 Studying Computer Science and Engineering at Daffodil International University
+- 🌱 Currently learning C programming, problem-solving, and core computer science concepts
+- 💻 Exploring programming through practice and small projects
+
+## Featured Repository
+
+- [Moon-bro-s-demo](https://github.com/abusaifkamal/Moon-bro-s-demo) — My first Git repository.
+
+## Contact
+
+- 📧 [abusaifkamalmoon@gmail.com](mailto:abusaifkamalmoon@gmail.com)
